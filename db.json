@@ -1,0 +1,95 @@
+{
+  "students": [
+    {
+      "name": "Rahul",
+      "course": "Java",
+      "age": "29",
+      "location": "Hyderabad",
+      "marks": "90",
+      "isPresent": true,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Priya",
+      "course": "Python",
+      "age": 21,
+      "location": "Bangalore",
+      "marks": 92,
+      "isPresent": true
+    },
+    {
+      "id": "3",
+      "name": "Arjun",
+      "course": "Java",
+      "age": 23,
+      "location": "Chennai",
+      "marks": 76,
+      "isPresent": false
+    },
+    {
+      "name": "Sneha",
+      "course": "MERN",
+      "age": 20,
+      "location": "Hyderabad",
+      "marks": 88,
+      "isPresent": true,
+      "id": "a7Lu56qBzAc"
+    },
+    {
+      "name": "Vikram",
+      "course": "Python",
+      "age": 24,
+      "location": "Pune",
+      "marks": 69,
+      "isPresent": true,
+      "id": "-EKoFQquDCc"
+    },
+    {
+      "name": "Anjali",
+      "course": "Java",
+      "age": 22,
+      "location": "Mumbai",
+      "marks": 95,
+      "isPresent": true,
+      "id": "Fi9OJDzCFtE"
+    },
+    {
+      "name": "Kiran",
+      "course": "MERN",
+      "age": 21,
+      "location": "Vijayawada",
+      "marks": 73,
+      "isPresent": false,
+      "id": "zUyuHi1yUSc"
+    },
+    {
+      "name": "Meena",
+      "course": "Python",
+      "age": 23,
+      "location": "Delhi",
+      "marks": 81,
+      "isPresent": true,
+      "id": "9AJAL3bQCe8"
+    },
+    {
+      "name": "Rohit",
+      "course": "Java",
+      "age": 25,
+      "location": "Hyderabad",
+      "marks": "84",
+      "isPresent": false,
+      "id": "V2nnFVs1sB0"
+    },
+    {
+      "name": "Saraswathi",
+      "course": "Python",
+      "age": "26",
+      "location": "Karimnagar",
+      "marks": "100",
+      "isPresent": true,
+      "id": "mHss3oBIeBk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
