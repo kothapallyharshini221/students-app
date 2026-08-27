@@ -22,7 +22,7 @@ const Home = () => {
     useEffect(() => {
         getStudents()
     }, [])
-
+     window.location.reload
     return (
         <div>
 

@@ -34,7 +34,7 @@ const Create = () => {
 
         addStudent()
     }
-
+   
     return (
         <div className="create-page">
 

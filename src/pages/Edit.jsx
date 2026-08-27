@@ -61,15 +61,14 @@ const Edit = () => {
         try {
 
             await axios.put(
-                `http://localhost:3000/students/${id}`,
-                student
-            )
-
+                `https://students-y8le.onrender.com/students/${id}`,student)
+            alert("Student updated successfully!")
             navigate('/')
 
         } catch (error) {
 
             console.log(error)
+             alert("Failed to update student")
 
         }
     }
